@@ -1,0 +1,70 @@
+﻿ingredient_id,ingredient_name,category,stock_unit,source_status,notes
+B001,Ayam fillet,Protein,kg,PEMETAAN_WAWANCARA,Wawancara menyebut dada ayam dibeli per bungkus dan beratnya tidak tetap. Nama ayam fillet pada daftar menu dipakai sebagai pemetaan sementara; kesetaraannya perlu dikonfirmasi.
+B002,Ayam suwir,Protein,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B003,Kulit ayam,Protein,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B004,Nugget ayam,Protein olahan,pcs,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B005,Sosis ayam,Protein olahan,pcs,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B006,Bakso,Protein olahan,pcs,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B007,Ikan teri,Protein,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B008,Telur ayam,Protein,butir,PEMETAAN_WAWANCARA,Wawancara menyebut telur dibeli 4 piring seharga Rp200.000. Nama telur ayam merupakan pemetaan agar lebih spesifik; isi per piring dan konversi ke butir belum diketahui.
+B009,Beras,Bahan pokok,kg,WAWANCARA,Wawancara menyebut beras dibeli per karung sekitar Rp285.000. Berat karung belum diketahui; kg hanya satuan simulasi.
+B010,Mi instan Indomie goreng,Bahan pokok,pcs,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; merek/varian dan penggunaannya perlu dikonfirmasi.
+B011,Mi instan Indomie kuah,Bahan pokok,pcs,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; merek/varian dan penggunaannya perlu dikonfirmasi.
+B012,Tepung terigu,Tepung dan pelapis,kg,WAWANCARA,Disebut sebagai bahan pokok dalam wawancara; satuan pembelian dan penggunaan belum tercatat. kg hanya satuan simulasi.
+B013,Tepung roti,Tepung dan pelapis,kg,WAWANCARA,Disebut sebagai bahan pokok dan dibeli mingguan; satuan pembelian belum tercatat. Satuan stok kg merupakan asumsi simulasi.
+B014,Tepung maizena,Tepung dan pelapis,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B015,Tepung bumbu serbaguna,Tepung dan pelapis,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B016,Petai,Sayuran dan buah,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B017,Bawang goreng,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Salah satu kemungkinan rincian kelompok bumbu; belum dikonfirmasi sebagai bahan yang benar-benar digunakan.
+B018,Daun bawang,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Salah satu kemungkinan rincian bumbu/menu; belum dikonfirmasi pemilik.
+B019,Kol,Sayuran dan buah,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B020,Sawi hijau,Sayuran dan buah,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B021,Wortel,Sayuran dan buah,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B022,Timun,Sayuran dan buah,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B023,Selada,Sayuran dan buah,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B024,Tomat,Sayuran dan buah,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; belum dikonfirmasi pemilik.
+B025,Kerupuk,Pelengkap,pcs,ESTIMASI_MENU,Estimasi bahan/pelengkap dari identifikasi menu; satuan pcs merupakan satuan simulasi.
+B026,Emping,Pelengkap,kg,ESTIMASI_MENU,Estimasi bahan/pelengkap dari identifikasi menu; belum dikonfirmasi pemilik.
+B027,Bawang merah,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian kelompok bumbu; belum dikonfirmasi pemilik.
+B028,Bawang putih,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian kelompok bumbu; belum dikonfirmasi pemilik.
+B029,Bawang bombay,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian bumbu/menu; belum dikonfirmasi pemilik.
+B030,Cabai rawit,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian bumbu/sambal; belum dikonfirmasi pemilik.
+B031,Cabai merah keriting,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian bumbu/sambal; belum dikonfirmasi pemilik.
+B032,Garam,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian kelompok bumbu; belum dikonfirmasi pemilik.
+B033,Gula pasir,Bumbu dan rempah,kg,PEMETAAN_WAWANCARA,Wawancara menyebut gula tanpa jenis. Gula pasir merupakan pemetaan spesifik dari daftar bahan; belum dikonfirmasi.
+B034,Merica/lada bubuk,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian kelompok bumbu; belum dikonfirmasi pemilik.
+B035,Kaldu ayam bubuk,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian kelompok bumbu; belum dikonfirmasi pemilik.
+B036,Penyedap rasa,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian kelompok bumbu; belum dikonfirmasi pemilik.
+B037,Terasi belacan,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian bumbu/sambal; belum dikonfirmasi pemilik.
+B038,Saus tomat ABC,Saus dan kondimen,ml,ESTIMASI_PEMECAHAN_KELOMPOK,Estimasi pemecahan kelompok saus. Merek ABC belum dikonfirmasi pemilik.
+B039,Saus sambal ABC,Saus dan kondimen,ml,ESTIMASI_PEMECAHAN_KELOMPOK,Estimasi pemecahan kelompok saus/sambal. Merek ABC belum dikonfirmasi pemilik.
+B040,Kecap manis,Saus dan kondimen,ml,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian kelompok saus; belum dikonfirmasi pemilik.
+B041,Kecap asin,Saus dan kondimen,ml,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian kelompok saus; belum dikonfirmasi pemilik.
+B042,Saus tiram,Saus dan kondimen,ml,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan rincian kelompok saus; belum dikonfirmasi pemilik.
+B043,Mayones,Saus dan kondimen,kg,WAWANCARA,Disebut secara langsung dalam wawancara; satuan pembelian dan penggunaan belum tercatat.
+B044,Saus BBQ,Saus dan kondimen,ml,ESTIMASI_PEMECAHAN_KELOMPOK,Estimasi rincian kelompok saus berdasarkan daftar menu; belum dikonfirmasi pemilik.
+B045,Saus lada hitam,Saus dan kondimen,ml,ESTIMASI_PEMECAHAN_KELOMPOK,Estimasi rincian kelompok saus berdasarkan daftar menu; belum dikonfirmasi pemilik.
+B046,Saus teriyaki,Saus dan kondimen,ml,ESTIMASI_PEMECAHAN_KELOMPOK,Estimasi rincian kelompok saus berdasarkan daftar menu; belum dikonfirmasi pemilik.
+B047,Margarin/mentega,Minyak dan lemak,kg,ESTIMASI_MENU,Estimasi bahan dari identifikasi menu; jenis yang digunakan perlu dikonfirmasi.
+B048,Minyak goreng,Minyak dan lemak,liter,WAWANCARA,Wawancara menyebut 1 bungkus = 2 liter. Jumlah pembelian berbeda antara 4 dan 20 bungkus; jumlah tersebut tidak ditetapkan sebagai pola pasti.
+B049,Teh,Minuman,pcs,ESTIMASI_MENU,"Estimasi bahan minuman; belum diketahui apakah teh celup, teh bubuk, atau bentuk lain."
+B050,Susu kental manis,Minuman,ml,ESTIMASI_MENU,Estimasi bahan minuman; merek dan ukuran kemasan belum dikonfirmasi.
+B051,Milo,Minuman,sachet,ESTIMASI_MENU,Estimasi bahan minuman; bentuk sachet merupakan asumsi untuk simulasi.
+B052,Bubuk coklat,Minuman,kg,ESTIMASI_MENU,Estimasi bahan minuman; belum dikonfirmasi pemilik.
+B053,Nutrisari,Minuman,sachet,ESTIMASI_MENU,Estimasi bahan minuman; bentuk sachet merupakan asumsi untuk simulasi.
+B054,Jeruk manis,Sayuran dan buah,kg,ESTIMASI_MENU,Estimasi bahan minuman/pelengkap; belum dikonfirmasi pemilik.
+B055,Jeruk nipis,Bumbu dan rempah,kg,ESTIMASI_PEMECAHAN_KELOMPOK,Kemungkinan bahan bumbu/sambal; belum dikonfirmasi pemilik.
+B056,Kopi bubuk,Minuman,kg,ESTIMASI_MENU,Estimasi bahan minuman; belum dikonfirmasi pemilik.
+B057,Cappuccino sachet,Minuman,sachet,ESTIMASI_MENU,"Estimasi bahan minuman; bentuk sachet tercantum pada nama bahan, ukuran kemasan belum diketahui."
+B058,Aqua botol,Minuman,botol,ESTIMASI_MENU,Estimasi produk minuman kemasan; ukuran botol belum diketahui.
+B059,Es batu,Minuman,kg,ESTIMASI_MENU,Estimasi bahan minuman; belum dikonfirmasi pemilik.
+B060,Gelas plastik,Kemasan,pcs,ESTIMASI_OPERASIONAL,Estimasi kebutuhan kemasan minuman; belum dikonfirmasi pemilik.
+B061,Sedotan,Kemasan,pcs,ESTIMASI_OPERASIONAL,Estimasi kebutuhan kemasan minuman; belum dikonfirmasi pemilik.
+B062,Sendok garpu plastik,Kemasan,pcs,ESTIMASI_OPERASIONAL,Estimasi kebutuhan kemasan; belum dikonfirmasi pemilik.
+B063,Kantong plastik/plastik kemasan,Kemasan,pcs,ESTIMASI_OPERASIONAL,Estimasi kebutuhan kemasan; belum dikonfirmasi pemilik.
+B064,Kertas nasi,Kemasan,pcs,ESTIMASI_OPERASIONAL,Estimasi kebutuhan kemasan; belum dikonfirmasi pemilik.
+B065,Sambal matah,Saus dan kondimen,kg,WAWANCARA,Disebut secara langsung dalam wawancara; satuan pembelian dan penggunaan belum tercatat.
+B066,Sambal mentah (siap saji),Saus dan kondimen,kg,WAWANCARA,Disebut secara langsung dalam wawancara sebagai sambal siap saji; satuan belum tercatat.
+B067,Keju,Pelengkap,kg,WAWANCARA,Disebut sebagai pelengkap dalam wawancara; satuan pembelian dan penggunaan belum tercatat.
+B068,Kotak makan,Kemasan,pcs,WAWANCARA,Wawancara menyebut kotak makan dibeli per pack dan termasuk pembelian mingguan. Isi per pack belum diketahui; pcs hanya satuan simulasi.
+B069,Telur asin,Protein,butir,WAWANCARA,Wawancara memberi contoh pembelian 4 butir seharga Rp16.000.
